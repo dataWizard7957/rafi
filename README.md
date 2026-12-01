@@ -16,14 +16,14 @@ Built by **Assembly Line AI** for the Michigan DevFest AI Hackathon (November 13
 
 The Orchestrate agents use the instance's default model, `gpt-oss-120b`. They call the Rafi API through 15 Python tools built with the Orchestrate ADK.
 
-### The loop
+### The loop:
 
 1. A caller asks for Sahadi hummus. It's out, so Front Desk offers the house-made one and logs the missed request.
 2. Rafi Manager sees the pattern (missed requests, reviews, sales pace) and drafts a supplier order.
 3. The owner approves it. The next caller hears "back tomorrow morning" and gets a hold.
 4. The owner taps **Received**. The hold becomes a pickup order, the customer is notified and review replies are drafted.
 
-## Architecture
+## Architecture:
 
 ```
 Browser mic ──► api/ (FastAPI, Cloud Run) ◄──► Gemini Live + Gemini vision (Vertex AI)
@@ -34,7 +34,7 @@ Browser mic ──► api/ (FastAPI, Cloud Run) ◄──► Gemini Live + Gemin
                 Cloud Storage (shelf photos)
 ```
 
-## Repo
+## Repo:
 
 ```
 api/           FastAPI backend: voice relay, uploads, agent tools, events
@@ -45,7 +45,7 @@ scripts/       Model and endpoint test scripts
 Dockerfile     API image (build from the repo root)
 ```
 
-## Setup
+## Setup:
 
 Commands are for Windows PowerShell; bash equivalents work the same way.
 
